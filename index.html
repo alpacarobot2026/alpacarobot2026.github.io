@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alpaca: An Interactive Platform for Social Robot Navigation</title>
+<meta name="description" content="Project page for Alpaca">
+
+<!-- Open Graph / social preview -->
+<meta property="og:title" content="Alpaca: An Interactive Platform for Social Robot Navigation">
+<meta property="og:description" content="Project page for Alpaca">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/third_floor_storyboard.png">
+
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+<!-- KaTeX: renders LaTeX math (e.g. $m^2$, $\SI{1.5}{m}$-style expressions written as $1.5\,\text{m}$)
+     anywhere in the page. Wrap inline math in $...$ and display math in $$...$$. -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body, {
+    delimiters: [
+      {left: '$$', right: '$$', display: true},
+      {left: '$', right: '$', display: false}
+    ]
+  });"></script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="container">
+    <!-- <p class="venue">HRI 2027</p> -->
+    <h1>Alpaca: An Interactive Platform for Social Robot Navigation</h1>
+
+    <ul class="authors">
+      <li><a href="#">Anonymous Author(s)</a><sup>1</sup></li>
+      <!-- <li><a href="#">Author Two</a><sup>1</sup></li>
+      <li><a href="#">Author Three</a><sup>2</sup></li>
+      <li><a href="#">Author Four</a><sup>2,&dagger;</sup></li> -->
+    </ul>
+
+    <!-- <ul class="affiliations">
+      <li><sup>1</sup>Institution One</li>
+      <li><sup>2</sup>Institution Two</li>
+    </ul> -->
+    <!-- <p class="note">&dagger;Corresponding author</p> -->
+
+    <div class="links">
+      <a class="btn" href="#" target="_blank" rel="noopener">
+        <span class="icon">📄</span> Paper
+      </a>
+      <a class="btn" href="https://github.com/alpacarobot2026/alpaca_ws.git" target="_blank" rel="noopener">
+        <span class="icon">💻</span> Code
+      </a>
+      <!-- <a class="btn" href="https://huggingface.co/datasets/alpaca2026/alpaca-hri" target="_blank" rel="noopener">
+        <span class="icon">🤗</span> Dataset
+      </a> -->
+      <a class="btn" href="#video">
+        <span class="icon">▶</span> Video
+      </a>
+      <a class="btn" href="#resources">
+        <span class="icon">📦</span> Resources
+      </a>
+      <!-- <a class="btn" href="#bibtex">
+        <span class="icon">❞</span> BibTeX
+      </a> -->
+    </div>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="section">
+    <figure class="teaser-figure">
+      <img class="teaser" src="assets/third_floor_storyboard.png" alt="Teaser figure placeholder" onerror="this.style.display='none'">
+      <figcaption>Overview of Alpaca, an integrated platform for deployed social robot navigation, combining human-scale embodiment, onboard 3D sensing, human tracking, navigation, and verbal/nonverbal interaction. The storyboard shows an end-to-end guide-robot deployment, from grounding a spoken request to navigating shared indoor space and completing the task.</figcaption>
+    </figure>
+  </section>
+
+  <section class="section" id="resources">
+    <h2>Resources</h2>
+    <table class="resources-table">
+      <thead>
+        <tr>
+          <th>Resource</th>
+          <th>Description</th>
+          <th>Link</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Bill of Materials</td>
+          <td>Full parts list and costs for building Alpaca.</td>
+          <td><a href="assets/bom.pdf" download>Download (PDF) ⭳</a></td>
+        </tr>
+        <tr>
+          <td>CAD files</td>
+          <td>3D CAD assembly for the robot chassis and torso.</td>
+          <td><a href="https://github.com/alpacarobot2026/alpacarobot2026.github.io/releases/download/v1.0.0/Alpaca_assembly_CAD.zip" target="_blank" rel="noopener">Download (ZIP) ⭳</a></td>
+        </tr>
+        <tr>
+          <td>Alpaca assembly guide</td>
+          <td>A step-by-step guide to assembling the Alpaca robot.</td>
+          <td><a href="https://sites.google.com/view/alpaca-assembly-guide-2026/home" target="_blank" rel="noopener">View ↗</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="section" id="abstract">
+    <h2>Abstract</h2>
+    <p>
+      Benchmarking in social robot navigation is hindered by the lack of suitable platforms: existing solutions either lack functional capabilities or social presence. Building one with both means integrating mobility, pedestrian perception, control, and interaction, an effort that can dominate the research it supports. We present Alpaca, an open, full-stack mobile platform built from off-the-shelf components to support benchmarking in the field. A dual-Ackermann base reaching $2.0\,\text{m/s}$ in a compact $0.36\,\text{m}^2$ footprint allows for maneuvering in crowds, and an aluminum torso of humanlike height $1.5\,\text{m}$ ensures visibility. A screen, microphone, and speaker enable social interaction, while a 3D LiDAR and camera support perception and navigation. A modular ROS&nbsp;2 stack integrates tracking, human motion prediction, and control with language-grounded interaction, so navigation can be studied as part of the interaction tasks it serves. We demonstrate the potential of Alpaca to support in-the-field benchmarking through two pilot studies: one centered on evaluating state-of-the-art human motion prediction models in a $400\,\text{m}^2$ atrium; one involving interactive guidance across three different constrained spaces. These experiments demonstrate the functional support that Alpaca can provide researchers targeting in-deployment testing of navigational and interactive features. We release the hardware design, bill of materials, and software stack so that the community can reproduce and build upon Alpaca for navigation-centric applications.
+    </p>
+  </section>
+
+  <section class="section" id="video">
+    <h2>Demonstration Video</h2>
+    <div class="video-wrapper">
+      <!-- Replace VIDEO_ID with your YouTube video ID, e.g. https://www.youtube.com/embed/VIDEO_ID -->
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/BLvS7-i-4jY"
+        title="Guidebot task example video"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+      </iframe>
+    </div>
+  </section>
+
+  <!-- <section class="section" id="method">
+    <h2>Method</h2>
+    <p>
+      METHOD OVERVIEW PLACEHOLDER &mdash; describe your approach here, and add a
+      figure to <code>assets/</code> (e.g. <code>assets/method.png</code>) illustrating
+      the pipeline.
+    </p>
+  </section> -->
+
+  <section class="section" id="system-overview">
+    <h2>System Overview</h2>
+    <figure class="figure">
+      <img class="figure-img" src="assets/alpaca_hardware.png" alt="Figure placeholder" onerror="this.style.display='none'">
+      <figcaption>Front view of the 1.55-meter-tall Alpaca robot with labels identifying its Ranger Mini mobile base, safety cushion, power converters, router, aluminum torso, Velodyne LiDAR, monitor, stereo camera, speaker, and microphone. The base is 0.5 meters wide.</figcaption>
+    </figure>
+
+    <figure class="figure">
+      <img class="figure-img" src="assets/Alpaca_system_diagram.png" alt="Figure placeholder" onerror="this.style.display='none'">
+      <figcaption> Overview of Alpaca's software architecture. The navigation module uses LiDAR for localization and human tracking, predicts pedestrian motion, and combines global planning with MPPI control. The interaction task module grounds spoken requests into structured task and speech outputs. The task manager coordinates navigation goals, execution status, and the face interface. Purple boxes indicate system inputs and human-facing outputs.</figcaption>
+    </figure>
+  </section>
+
+ 
+
+  <!-- <section class="section" id="results">
+    <h2>Results</h2>
+    <figure class = "figure"> 
+      <img class="figure-img" src="assets/traj_prediction_atrium_new.png" alt="Figure placeholder" onerror="this.style.display='none'">
+      <figcaption> The same atrium scene under all four prediction models. Each panel overlays that model's pedestrian forecasts, the AprilTag pseudo-ground truth, and the MPPI rollout it produces (legend inset). Forecasts differ in direction and length, and the resulting robot motion depends on how they interact with the controller and the local scene.</figcaption>
+    </figure>
+    <p>RESULTS PLACEHOLDER &mdash; add qualitative figures, tables, or comparisons here.</p>
+  </section> -->
+
+  <!-- <section class="section" id="bibtex">
+    <h2>BibTeX</h2>
+    <pre><code>@inproceedings{placeholder2026project,
+  title     = {PROJECT TITLE PLACEHOLDER},
+  author    = {Author One and Author Two and Author Three and Author Four},
+  booktitle = {CONFERENCE NAME YEAR PLACEHOLDER},
+  year      = {2026}
+}</code></pre>
+  </section> -->
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p>
+      Links:
+      <a href="#">Paper</a> ·
+      <a href="https://github.com/alpacarobot2026/alpaca_ws.git" target="_blank" rel="noopener">Code</a> 
+      <!-- <a href="https://huggingface.co/datasets/alpaca2026/alpaca-hri" target="_blank" rel="noopener">Dataset</a> -->
+    </p>
+    <p class="credit">Website adapted from common academic project page templates.</p>
+  </div>
+</footer>
+
+</body>
+</html>
